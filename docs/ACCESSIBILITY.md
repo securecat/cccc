@@ -1,6 +1,6 @@
 # Accessibility
 
-Last updated: 2026-11-17
+Last updated: 2026-12-08
 
 ## Priorities and Goals
 
@@ -14,10 +14,9 @@ For the UI, we target WCAG 2.2 Level AA, and we treat it as a minimum, not a cei
 
 ## Supported Environments
 
-- Browser: tested on Google Chrome and Microsoft Edge on Windows. We have not yet tested other browsers, such as Firefox and Safari
-- Operating systems: tested on Windows. We have not yet tested macOS, iOS, or Android
-- Eyedropper: tested on Chrome and Edge on Windows, where it can pick colors outside the browser, such as in PowerPoint
-- Screen readers: tested with NVDA on Windows. We have not yet tested other screen readers, including PC-Talker and VoiceOver
+- Browser: Google Chrome, Microsoft Edge
+- Operating systems: Windows
+- Screen readers: NVDA
 
 ## Known Limitations
 
@@ -65,7 +64,7 @@ When you change the UI:
 - Don't dismiss status messages automatically
 - Don't add anything that moves on its own, such as auto-scrolling
 
-After the change, check that everything can be operated with a keyboard alone, and that a screen reader such as NVDA reads the content correctly.
+After the change, check that everything can be operated with a keyboard alone, and that a screen reader reads the content correctly.
 
 Don't show the results by color alone; keep text such as "✓ OK" and "✗ NG". Don't add transitions or animations, such as on hover or when switching themes; show hover and pressed states with changes in color or border thickness only. The results are announced through a live region (`#announce`), so when you change what the results show, update the announced text as well. The comment at the top of the CSS in `index.html` lists the contrast ratios we checked for the color palette, so update it when you change the colors.
 
@@ -81,7 +80,7 @@ Suggestions about this statement or our approach to accessibility are also welco
 
 # アクセシビリティ
 
-最終更新：2026-11-17
+最終更新：2026-12-08
 
 ## 優先事項と目標
 
@@ -95,10 +94,9 @@ UIは WCAG 2.2 のレベル AA を目標とし、これを上限ではなく下�
 
 ## 対応している環境
 
-- ブラウザ：Windows の Google Chrome、Microsoft Edge で動作を確認済み。Firefox、Safari など、ほかのブラウザではまだ試していません
-- OS：Windows で動作を確認済み。macOS、iOS、Android ではまだ試していません
-- スポイト：Windows の Chrome、Edge で、ブラウザの外（PowerPoint など）の色を拾えることを確認済み
-- スクリーンリーダー：Windows の NVDA で読み上げを確認済み。PC-Talker、VoiceOver など、ほかのスクリーンリーダーではまだ試していません
+- ブラウザ：Google Chrome、Microsoft Edge
+- OS：Windows
+- スクリーンリーダー：NVDA
 
 ## 既知の制限
 
@@ -146,7 +144,7 @@ UIを変更するときは、次を守ってください。
 - ステータスメッセージを自動で消さない
 - 自動スクロールなど、ひとりでに動くものを作らない
 
-変更したあとは、キーボードだけですべて操作できること、NVDA などのスクリーンリーダーで内容が正しく読み上げられることを確認してください。
+変更したあとは、キーボードだけですべて操作できること、スクリーンリーダーで内容が正しく読み上げられることを確認してください。
 
 判定結果を色だけで示さず、「✓ OK」「✗ NG」のような文字を残してください。hover やテーマの切り替えなどに、トランジションやアニメーションを付けないでください。hover や押している間の状態は、色や枠の太さの変化だけで示してください。判定結果はライブリージョン（`#announce`）でも読み上げているので、表示する判定の内容を変えるときは、読み上げる文も合わせて更新してください。`index.html` の CSS の冒頭のコメントに、カラーパレットで確認したコントラスト比を書いているので、色を変えたら更新してください。
 
